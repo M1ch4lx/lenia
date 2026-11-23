@@ -1,0 +1,30 @@
+[
+  {
+    "code": "OG2g",
+    "name": "Gyrorbium gyrans",
+    "params": {
+      "R": 13,
+      "T": 10,
+      "b": "1",
+      "m": 0.156,
+      "s": 0.0224,
+      "kn": 1,
+      "gn": 1
+    },
+    "cells": "10.EL2QLE$7.TpU2qHqCpXpUpNpFL$4.JrVtTuKuPuKtLrXqTqHqCpPpDG$3.qWtDqRpKqEsMuXvBtGrApXpUpSpIO$2.rQrN4.pAuAvRtTrIpUpIpKpFO$.pSsM6.tJwFuNsPsFrVpPpDL$.uFB6.tJ2yO2yLyOyDsKL$pDuC6.pFxW3yOwIwD2xPqH$rNtV5.EsMxCyIyOwXtJsMtJwFuX$sHuSV3.EpDvOwFxEwQsRqR2qHsFvWE$rQvJsWpPQpKpSqCvEvBuCpD3.BpDtGrQ$pXuKvMuPtLsWsCrIuCtBrS6.qWrQ$EsKvEwXyBwLtVrVsCrDqH6.pXrG$.qHtVxJyOwQrQpNqJpPV6.qJqE$.JsUxMyOrX10.pFqRJ$2.rQxPwIpI9.pKqJT$2.qJxEuPpKB7.qCpP$2.EvOvMpPO5.TrGqH$3.sCyOqEpIOEBOqHqEsRtG$4.xMsMqJqCpXqJqRpIqOuCtBsF$5.xPrAqTqMpSE.rSsMrLqRqHV.TpS$6.vErDE2.VpPB$7.pIrNqHpKQ!"
+  },
+  {
+    "code": "2F5l",
+    "name": "Pentafolium lithos",
+    "params": {
+      "R": 18,
+      "T": 10,
+      "b": "1,1",
+      "m": 0.26,
+      "s": 0.038,
+      "kn": 1,
+      "gn": 1
+    },
+    "cells": "6.5yO7.qM3yO$5.6yO7.6yO$5.7yO6.6yOyL$4.8yOvO4.8yO$4.21yO$4.21yO$6.3yO10.4yOpP$6.3yO11.3yO$7.2yO11.3yO$6.3yO11.tL2yO$6.2yO5.vOyOuX5.2yO$5.3yO4.4yOwV4.2yOxR$.6yOyL4.5yO4.4yOvEwN$pP6yO5.5yO5.6yO$7yO6.3yO6.7yO$7yO14.qM7yO$8yOtB11.yL7yOrG$.9yO9.9yO$.10yO7.10yO$2.4yO3.3yOtQ3.4yO3.4yO$10.3yOyL.4yO5.qM$11.7yO$10.tO7yO$10.8yOuU$10.9yO$10.8yO$12.5yO!"
+  }
+]

@@ -44,14 +44,21 @@ def make_initial_state(size: int) -> np.ndarray:
     return state
 
 
-def make_kernel_fft(size: int, radius: float) -> np.ndarray:
+def make_kernel_fft(size: int, radius: float,
+                    peaks: tuple[float, ...] = (1.0,)) -> np.ndarray:
     y, x = np.meshgrid(np.arange(size) - size // 2, np.arange(size) - size // 2, indexing='ij')
     r = np.hypot(x, y) / radius
     kernel = np.zeros_like(r)
-    inside = (r > 0) & (r < 1)
-    
-    
-    kernel[inside] = np.exp(4.0 - 1.0 / (r[inside] * (1.0 - r[inside])))
+    inside = r < 1
+    scaled = r[inside] * len(peaks)
+    ring = scaled.astype(int)
+    phase = scaled - ring
+    nonzero = phase > 0
+    values = np.zeros_like(phase)
+    phase = phase[nonzero]
+    values[nonzero] = np.asarray(peaks)[ring[nonzero]] * np.exp(
+        4.0 - 1.0 / (phase * (1.0 - phase)))
+    kernel[inside] = values
     kernel /= kernel.sum()
     return rfft2(np.fft.ifftshift(kernel))
 
@@ -80,10 +87,14 @@ def periodic_difference(new: float, old: float, size: int) -> float:
     return float((new - old + size / 2) % size - size / 2)
 
 
-def follow_orbium(state: np.ndarray, width: int = 52) -> np.ndarray:
+def follow_orbium(state: np.ndarray, width: int = 52, *,
+                  center: tuple[float, float] | None = None) -> np.ndarray:
     n = state.shape[0]
     width = min(width, n)
-    _, cx, cy = measurements(state)
+    if center is None:
+        _, cx, cy = measurements(state)
+    else:
+        cx, cy = center
     if not np.isfinite([cx, cy]).all():
         return state[n // 2 - width // 2:n // 2 + width // 2,
                      n // 2 - width // 2:n // 2 + width // 2]
@@ -154,7 +165,9 @@ def save_results(out: Path, frames: dict[int, np.ndarray],
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description='Lenia: Orbium, prototyp w Pythonie')
+    parser = argparse.ArgumentParser(
+        description='Lenia: symulacja pojedynczego Orbium',
+        epilog='Serie pomiarów: python lenia_experiments.py --list')
     parser.add_argument('--size', type=int, default=128, help='szerokosc i wysokosc siatki')
     parser.add_argument('--radius', type=float, default=13.0, help='promien jadra R')
     parser.add_argument('--mu', type=float, default=.15, help='centrum funkcji wzrostu')
