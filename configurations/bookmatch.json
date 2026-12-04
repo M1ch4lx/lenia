@@ -1,0 +1,16 @@
+[
+  {
+    "code": "PX06",
+    "name": "Bookmatch",
+    "params": {
+      "R": 12,
+      "T": 10,
+      "b": "1,9/20",
+      "m": 0.224,
+      "s": 0.0274,
+      "kn": 1,
+      "gn": 1
+    },
+    "cells": "5.AB2DBA6.AB2DBA$3.ADLW2pGXMDA2.ADMX2pGWLDA$3.FpEqTsGtBtCsIqVpGG2AGpGqVsItCtBsGqTpEF$2.EpMsKvIwW2xKwXvLsPpP2FpPsPvLwX2xKwWvIsKpME$.BXsDvQxExC2wSxBxEvUsI2pCsIvUxExB2wSxCxEvQsDXB$.HqFtIuTuXvA2vCvAuXuUtL2qKtLuUuXvA2vCvAuXuTtIqFH$APqKsCtRvOwU2xHwVvQtUsE2qNsEtUvQwV2xHwUvOtRsCqKPA$BPpUsHvOxKxP2xJxOxLvSsM2pWsMvSxLxO2xJxPxKvOsHpUPB$BMqFtKvIvLvF2vCvFvLvJtO2qJtOvJvLvF2vCvFvLvItKqFMB$BPqNsJtPvBwEwPwQwFvDtRsL2qQsLtRvDwFwQwPwEvBtPsJqNPB$BQpWsAvDxFxQ2xMxQxGvHsE2qAsEvHxGxQ2xMxQxFvDsApWQB$BMqBtHvKvDuAtHtGtXvCvLtL2qFtLvLvCtXtGtHuAvDvKtHqBMB$BOqNsGrUqPpS2pIpRqNrSsH2qQsHrSqNpR2pIpSqPrUsGqNOB$BQpRpOVKF2DFJVpO2pRpOVJF2DFKVpOpRQB$BKMGCA4.ABG2MGBA4.ACGMKB$BCBA8.A2BA8.ABCB!"
+  }
+]
