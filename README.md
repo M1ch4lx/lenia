@@ -91,6 +91,21 @@ Plik `animacja.gif` odtwarza wybrane przebiegi z każdej serii. W próbach regen
 - *Pentafolium lithos* spełniło kryterium regeneracji po usunięciu 20% masy ze środka w ciągu 12 jednostek czasu. W tej próbie oba pozostałe wzory zanikły.
 - W serii ziaren z małego pierścienia powstał trwały stacjonarny wzór. Większy pierścień o tej samej masie zanikł.
 
+## Bookmatch i Third Light
+
+Lokalne konfiguracje [Bookmatch](configurations/bookmatch.json) i [Third Light](configurations/third-light.json) można odtworzyć z plików JSON. Porównanie wykorzystuje planszę 256 × 256 i wspólny czas symulacji od 0 do 80. Plik Third Light zawiera także kontrolę z identyczną regułą i tymi samymi dwoma wzorami startowymi rozsuniętymi na 64 zamiast 56 komórek.
+
+- [Animacja porównawcza](nowe_wzorce/porownanie.gif) pokazuje Bookmatch w pełnym kadrze i w zbliżeniu oraz oba warianty Third Light.
+- [Atlas kształtów](nowe_wzorce/atlas.png) zestawia te same chwile dla wszystkich trzech konfiguracji.
+- [Wykres dynamiki](nowe_wzorce/dynamika.png) pokazuje masę względną i liczbę aktywnych komórek w każdej kolumnie siatki w czasie.
+
+Bookmatch rozrasta się w labiryntową teksturę, osiągając w chwili `t = 80` około 132 razy większą masę niż na początku. W Third Light przy rozstawie 56 komórek oba wzory łączą się i powstaje jeden pulsujący pierścień. Przy 64 komórkach na końcu nadal widać dwa osobne pierścienie.
+
+```bash
+python lenia_nowe_wzorce.py
+python lenia_json.py configurations/third-light.json --index 1 --out wyniki_third_light_kontrola
+```
+
 ## Jak działa model
 
 Stan `A` to tablica `N×N` z liczbami od 0 do 1. Znormalizowane jądro `K` jest gładkim pierścieniem. Potencjał obliczamy przez cykliczną konwolucję FFT:
